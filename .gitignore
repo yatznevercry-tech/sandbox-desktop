@@ -1,0 +1,4 @@
+*.log
+.tigerpass
+*.png
+novnc-tunnel.log
