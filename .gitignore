@@ -2,3 +2,5 @@
 .tigerpass
 *.png
 novnc-tunnel.log
+firefox-profile/*
+!firefox-profile/user.js
